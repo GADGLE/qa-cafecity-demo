@@ -1,0 +1,18 @@
+{
+  "name": "qa-cafecity-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pruebas E2E, de accesibilidad y documentación de QA para la demo de la tienda Cafecity",
+  "scripts": {
+    "test": "playwright test",
+    "test:local": "BASE_URL=http://localhost:4173/ playwright test",
+    "report": "playwright show-report"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
