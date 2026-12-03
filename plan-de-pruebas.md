@@ -17,6 +17,8 @@ Verificar que un cliente pueda elegir un café, armar su carrito, pedir sin regi
 - Carrito: sumar, separar líneas, cambiar cantidades, quitar, persistencia y costo de envío.
 - Checkout como invitado: validaciones, confirmación y código de pedido.
 - Mensajes de pedido por WhatsApp.
+- Páginas por segmento, formulario de cotización calificado (preguntas obligatorias y etiqueta de prioridad) y medición de cada enlace de contacto.
+- Títulos únicos y enlaces internos sin romper.
 - Accesibilidad básica (WCAG 2.1 AA con axe-core y teclado).
 
 **Fuera del alcance**

@@ -7,6 +7,9 @@ const paginas = [
   { nombre: 'ficha de producto', url: 'producto.html?id=villa-rica-lavado' },
   { nombre: 'carrito', url: 'carrito.html', conProducto: true },
   { nombre: 'checkout', url: 'checkout.html', conProducto: true },
+  { nombre: 'página de segmento', url: 'cafeterias.html' },
+  { nombre: 'contacto', url: 'contacto.html' },
+  { nombre: 'panel de métricas', url: 'metricas.html' },
 ];
 
 test.describe('Accesibilidad (WCAG 2.1 AA con axe-core)', () => {

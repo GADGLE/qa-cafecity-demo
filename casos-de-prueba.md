@@ -27,8 +27,17 @@ Prioridad: **A** crítica, **M** media, **B** baja. Todos están automatizados e
 | CP-21 | WhatsApp | Mensaje desde la ficha | Natural 1 kg, prensa, 2 unidades | Incluye café, presentación, molienda y S/ 276 | A | whatsapp.spec.ts |
 | CP-22 | WhatsApp | Mensaje desde el carrito | 2 líneas | Incluye ambas líneas y total S/ 83 | A | whatsapp.spec.ts |
 | CP-23 | WhatsApp | Mensaje de confirmación | Pedido contra entrega | Incluye el código y el distrito | M | whatsapp.spec.ts |
-| CP-24 | Accesibilidad | Análisis axe por página | Inicio, ficha, carrito, checkout | 0 violaciones graves o críticas | A | accesibilidad.spec.ts |
+| CP-24 | Accesibilidad | Análisis axe por página | Inicio, ficha, carrito, checkout, segmento, contacto, métricas | 0 violaciones graves o críticas | A | accesibilidad.spec.ts |
 | CP-25 | Accesibilidad | Teclado | Primer Tab | Enfoca "Saltar al contenido" | M | accesibilidad.spec.ts |
 | CP-26 | Accesibilidad | Etiquetas del formulario | 5 campos | Cada campo tiene etiqueta | A | accesibilidad.spec.ts |
 | CP-27 | Regresión | BUG-01 | Cantidad 0 en la ficha | Sin precio ni enlace de WhatsApp hasta corregir | A | regresion.spec.ts |
 | CP-28 | Regresión | BUG-02 | Cantidad 2.5 | Se rechaza con mensaje | M | regresion.spec.ts |
+| CP-29 | Medición | Todos los enlaces de contacto están medidos | 9 páginas; WhatsApp, correo y teléfono | Cada enlace tiene `data-umami-event` igual a su canal y una ubicación | A | medicion.spec.ts |
+| CP-30 | Medición | El mensaje dice desde qué página se escribe | Página de cafeterías | El texto de WhatsApp y el asunto del correo nombran la página | A | medicion.spec.ts |
+| CP-31 | Medición | Títulos únicos | 10 páginas | Ningún título se repite | M | medicion.spec.ts |
+| CP-32 | Medición | Enlaces internos y anclas | Todos los enlaces internos de 9 páginas | Responden 200 y las anclas existen | A | medicion.spec.ts |
+| CP-33 | Formulario | Preguntas obligatorias | Formulario vacío | Errores en tipo de cliente, consumo y nombre; no se prepara la consulta | A | medicion.spec.ts |
+| CP-34 | Formulario | Etiqueta de prioridad | Más de 15 kg, de 5 a 15 kg, de 2 a 5 kg (tabla de decisión) | Solo los dos primeros llevan «[Pedido mayorista]»; el asunto incluye la página de origen | A | medicion.spec.ts |
+| CP-35 | Formulario | Una sola fuente para las listas | formulario-config.json | Las opciones del formulario son exactamente las del archivo | M | medicion.spec.ts |
+| CP-36 | Segmentos | Selector y submenú | Página de oficinas | Un solo `aria-current` y conteos de cafés iguales a la configuración | M | medicion.spec.ts |
+| CP-37 | Medición | Panel de métricas y privacidad | 1 clic en WhatsApp y 1 consulta | El panel cuenta 1 clic, 1 consulta y 1 mayorista; no se guardan nombre, correo ni celular | A | medicion.spec.ts |
